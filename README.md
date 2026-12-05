@@ -1,59 +1,46 @@
-<div align="center">
-
 # Sidiney Rodrigues
 
-## Pedagogia para construir produtos. Dados para melhorá-los.
+**Pedagogo · Conteúdo educacional · Design instrucional · EdTech · Dados**
 
-Transformo problemas de aprendizagem em experiências digitais **claras, inclusivas e testáveis**.
+Transformo perguntas em atividades, percursos de aprendizagem e recursos digitais. Minha contribuição conecta concepção pedagógica, curadoria de fontes, redação, revisão e desenvolvimento assistido por IA. A escrita, a poesia e a caligrafia são diferenciais autorais desse trabalho.
 
-**Produto educacional · Learning Experience · EdTech · Dados**  
-**Interesse:** equipes remotas e multidisciplinares
+[Amostras de trabalho em PT / EN / ES](https://sidineyr.github.io/conteudo/) · [Portfólio](https://sidineyr.github.io/) · [LinkedIn](https://www.linkedin.com/in/sidineyrodrigues/) · [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/6984746568461949)
 
-[Portfólio](https://sidineyr.github.io/) · [LinkedIn](https://www.linkedin.com/in/sidineyrodrigues/?locale=pt) · [Currículo Lattes](http://lattes.cnpq.br/6984746568461949)
+## Seis projetos para conhecer meu trabalho
 
-</div>
+| Projeto | Proposta educacional | O que examinar |
+| --- | --- | --- |
+| [CallGuide](https://github.com/sidineyr/callguid) | Observar o movimento das letras e praticar escrita cursiva | [Apresentação e downloads](https://sidineyr.github.io/callguide/), palavras personalizadas e prática; Android e desktop |
+| [Python Swirl](https://github.com/sidineyr/python-swirl-statistics) | Aprender Python e interpretar dados | Dez módulos, notebooks, exemplos comentados e desafios; execução no Colab ou Jupyter |
+| [Einstein — Física em Movimento](https://github.com/sidineyr/Einstein-Fisica) | Investigar previsões, grandezas e modelos físicos | Doze missões, bancada de forças e materiais para professores |
+| [ART](https://github.com/sidineyr/art) | Relacionar apreciação, contexto e criação artística | Trinta encontros, cinco ateliês e fontes identificadas |
+| [Math!](https://github.com/sidineyr/math) | Compreender matemática explorando exemplos e modelos | Trinta e um encontros e dez laboratórios; áreas avançadas introdutórias |
+| [Filosofia Aberta](https://github.com/sidineyr/filosofia-aberta) | Ler uma passagem e construir uma reflexão própria | Catorze etapas, três rotas regionais, fontes e direitos por leitura |
 
----
+A publicação do CallGuide na Google Play aguarda autorização do Google. Os downloads disponíveis são os arquivos distribuídos pelo GitHub.
 
-> **Meu diferencial:** traduzo necessidades de estudantes e educadores em requisitos que design, dados e desenvolvimento conseguem construir, testar e melhorar.
+As [amostras comentadas](https://sidineyr.github.io/conteudo/) apresentam público, objetivo, atividade, decisões pedagógicas, fontes e limites. A publicação e os contadores demonstram disponibilidade e acesso; não estabelecem eficácia de aprendizagem.
 
-**Escutar → simplificar → prototipar → testar → medir**
+## Minha atuação
 
-Não digo apenas o que sei — deixo você testar.
+Sou formado em Pedagogia pela UNIVALI. Minha trajetória reúne docência, formação e coordenação de educadores, tecnologia em ambiente escolar e análise de indicadores sociais. Nos projetos independentes, assumo a concepção, a direção pedagógica e as decisões editoriais, com apoio de IA à pesquisa, à programação e à revisão.
 
-| Projeto | Problema enfrentado | Evidência entregue |
-|---|---|---|
-| **[CallGuide — Letras Cursivas](https://github.com/sidineyr/callguid)** | Tornar visível o movimento da escrita e oferecer prática acessível | 52 letras animadas, palavras personalizadas com acentos e prática sobre o modelo.<br>Android · Kotlin · Offline · [Baixar APK](https://github.com/sidineyr/callguid/raw/refs/heads/master/CallGuide.apk) · [Código](https://github.com/sidineyr/callguid/tree/source/2.1.0) |
-| **[Einstein — Física em Movimento](https://sidineyr.github.io/Einstein-Fisica/)** | Física ensinada sem investigação | 12 missões, quatro laboratórios e progresso local.<br>React · TypeScript · [Código](https://github.com/sidineyr/Einstein-Fisica) |
-| **[Horizonte](https://horizonte-vocacional.blubier.chatgpt.site/)** | Escolhas profissionais sem orientação acessível | 29 perguntas, seis idiomas e privacidade por padrão.<br>React · TypeScript · [Código](https://github.com/sidineyr/horizonte) |
-| **[Quality View — QV](https://sidineyr.github.io/qv/)** | Qualidade de vida observada de forma fragmentada | 24 perguntas, seis dimensões, histórico local e CSV.<br>HTML · CSS · JavaScript · [Código](https://github.com/sidineyr/qv) |
-| **[Simple DjIA](https://github.com/sidineyr/PythonProjects/blob/master/SimpleDjIA/README.md)** | Recomendações musicais difíceis de compreender | Quatro perfis e seleção local, aberta e explicável.<br>Python · Tkinter · [Código](https://github.com/sidineyr/PythonProjects/tree/master/SimpleDjIA) |
+Uso Python, Git, Linux e recursos de visualização conforme a necessidade. A presença de uma tecnologia em um projeto não é uma declaração de especialização em toda a sua infraestrutura. Os repositórios indicam as condições e licenças de cada material.
 
-## CallGuide — do papel ao aplicativo
+Busco trabalho remoto e colaboração em **conteúdo educacional, curadoria, design instrucional, EdTech, formação de professores e dados**.
 
-Aplicativo Android gratuito para crianças e adultos observarem a escrita cursiva e praticarem seu próprio traço. Digite uma palavra ou nome, acompanhe a animação e desenhe sobre o modelo, com pausa, velocidade ajustável, borracha e palavras favoritas locais. A versão disponível no GitHub funciona offline, sem conta ou anúncios.
+[Academia.edu](https://independent.academia.edu/SidineyRodrigues) · [ResearchGate](https://www.researchgate.net/profile/Sidiney_Rodrigues3) · [Ensaios e poesia](https://sidineyr.substack.com/)
 
-A identidade do projeto parte da **Sidiney Caligrafia Refinada**, inspirada na escrita com caneta esferográfica **BIC**.
+## English
 
-**[Baixar o aplicativo →](https://github.com/sidineyr/callguid/raw/refs/heads/master/CallGuide.apk)** · [Como instalar](https://github.com/sidineyr/callguid#baixar-e-instalar) · [Baixar a fonte TTF](https://github.com/sidineyr/callguid/raw/80bf6f2d79ac7f85c2d7e68b4855ecf85211bd16/fonts/sidiney-caligrafia/SidineyCaligrafia-Refinada.ttf) · [Publicação no Substack](https://substack.com/home/post/p-223397084)
+**Pedagogue | Educational Content & Instructional Design | EdTech | Teacher Development | Open Educational Resources | Data Analysis**
 
-## Currículo em 30 segundos
+I design learning paths, practical activities and resources for teachers. My independent work combines pedagogical direction, source curation, writing and AI-assisted application development under human review. Handwriting and poetry complement this practice. My background includes teaching, educator coordination, Linux in schools and social indicator analysis. I am open to remote roles and collaboration. [Review six work samples, their sources and limits.](https://sidineyr.github.io/conteudo/#en)
 
-- **Formação:** Pedagogia — Universidade do Vale do Itajaí (Univali).
-- **Trajetória:** 11+ anos em projetos educacionais, com atuação em tecnologia, inclusão e análise de dados.
-- **Ferramentas:** Python, JavaScript, TypeScript, React, HTML/CSS, SQL, Git/GitHub e Linux.
-- **Melhor encaixe:** produto educacional, experiências de aprendizagem e dados em equipes remotas.
+## Español
 
-## Próximo capítulo
+**Pedagogo | Contenidos educativos y diseño instruccional | EdTech | Formación docente | Recursos educativos abiertos | Análisis de datos**
 
-Quero integrar uma equipe que trate aprendizagem como produto: com pesquisa, prototipação, acessibilidade e evidências. Posso atuar da definição do problema à melhoria contínua, fazendo a ponte entre pedagogia e tecnologia.
+Diseño itinerarios de aprendizaje, actividades y recursos para docentes. Mi trabajo independiente combina dirección pedagógica, curaduría de fuentes, escritura y desarrollo de aplicaciones con apoyo de IA y revisión humana. La caligrafía y la poesía complementan esta práctica. Mi trayectoria incluye docencia, coordinación de educadores, Linux en escuelas y análisis de indicadores sociales. Busco oportunidades remotas y colaboración. [Seis muestras de trabajo, con fuentes y límites.](https://sidineyr.github.io/conteudo/#es)
 
-**[Vamos conversar no LinkedIn →](https://www.linkedin.com/in/sidineyrodrigues/?locale=pt)**
-
----
-
-<div align="center">
-
-Tecnologia que ensina, explica e respeita quem usa.
-
-</div>
+Revisão editorial: 05/12/2026. Forks e exercícios históricos não são apresentados como criações integrais do autor.
